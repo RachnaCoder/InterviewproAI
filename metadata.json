@@ -1,0 +1,5 @@
+{
+  "name": "InterviewPro AI",
+  "description": "Realistic AI-powered mock interviews based on your resume and job description.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
